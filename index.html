@@ -85,18 +85,6 @@ background:linear-gradient(var(--rk,var(--z)),var(--rk,var(--z))) left top/3px 2
 @media (max-width:860px){.glowa{grid-template-columns:1fr;margin-bottom:32px}}
 .dalej{display:inline-block;margin-top:34px;font:600 17px/1.3 Jost,sans-serif;color:var(--zh);text-decoration:none;border-bottom:2px solid var(--z);padding-bottom:3px}
 .dalej:hover{color:var(--zc)}
-/* na co - karty przesuwane */
-.karty{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
-.karta{background:#fff}
-.karta img{width:100%;aspect-ratio:3/2;object-fit:cover;background:var(--sz)}
-.karta h3{margin:18px 0 8px}
-.karta p{color:var(--t2);font-size:16px}
-@media (max-width:999px){
- .karty{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:16px;margin-inline:-16px;padding:0 16px 14px;scroll-padding-inline:16px;scrollbar-width:thin;cursor:grab}
- .karta{flex:0 0 min(230px,70vw);scroll-snap-align:start}
-}
-.przes{display:none;font-size:14px;color:var(--t2);margin-top:6px}
-@media (max-width:999px){.przes{display:block}}
 /* warunki */
 .warunki{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:48px 80px;align-items:start}
 .warunki .opis p{color:var(--t2);font-size:18px;margin-top:20px;max-width:30em}
@@ -263,6 +251,113 @@ section[id]{scroll-margin-top:72px}
 .vz-box h3{font-size:clamp(21px,2.3vw,27px)}
 .vz-box p{color:var(--t2);margin-top:12px;max-width:46em}
 .vz-box .dalej{margin-top:22px}
+/* na co - sprzęt i branże */
+#na-co .nr{display:inline-grid;place-items:center;width:44px;height:44px;font:600 17px/1 Jost,sans-serif;color:var(--zh);border:3px solid var(--z);border-left:0;
+background:linear-gradient(var(--z),var(--z)) left top/3px 26% no-repeat,linear-gradient(var(--z),var(--z)) left bottom/3px 26% no-repeat}
+#na-co h3{font-size:clamp(22px,2.2vw,28px)}
+#na-co .ptk{list-style:none;margin:20px 0 0;padding:0}
+#na-co .ptk li{position:relative;padding:10px 0 10px 30px;border-top:1px solid #D3D9D6;font-size:16.5px}
+#na-co .ptk li::before{content:"";position:absolute;left:2px;top:18px;width:13px;height:7px;border-left:3px solid var(--z);border-bottom:3px solid var(--z);transform:rotate(-45deg)}
+#na-co .part{margin-top:16px;padding-left:14px;border-left:3px solid var(--z);font-size:15.5px;color:var(--t2)}
+.nr1{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);background:var(--sz);margin-bottom:28px}
+.nr1-zdj{position:relative;background:#fff;display:grid;grid-template-columns:1.55fr 1fr;grid-template-rows:1fr 1fr;gap:8px;padding:30px;align-items:center;justify-items:center}
+.nr1-zdj::before{content:"";position:absolute;inset:14px;border:3px solid var(--z);border-left:0;pointer-events:none;
+background:linear-gradient(var(--z),var(--z)) left top/3px 22% no-repeat,linear-gradient(var(--z),var(--z)) left bottom/3px 22% no-repeat}
+.nr1-zdj img{width:100%;height:auto}
+.nr1-zdj .n-gl{grid-row:1/3;max-width:400px}
+.nr1-zdj .n-m1,.nr1-zdj .n-m2{max-width:220px}
+.nr1-tr{padding:clamp(28px,4vw,52px)}
+.nr1-tr h3{margin:18px 0 14px;font-size:clamp(26px,2.8vw,36px)}
+.nr1-lead{font-size:18px;color:var(--t)}
+.nr1 .uw{margin-top:18px;font-size:15.5px;color:var(--t2)}
+.nr1 .dalej{margin-top:22px}
+.sprzet{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.sp{display:flex;flex-direction:column;align-items:flex-start;border-bottom:3px solid var(--z);padding-bottom:26px}
+.sp-zdj{width:100%;aspect-ratio:4/3;overflow:hidden;background:var(--sz);margin-bottom:22px}
+.sp-zdj img{width:100%;height:100%;object-fit:cover}
+.sp h3{margin:16px 0 10px}
+.sp p{color:var(--t2);font-size:16.5px}
+.sp .part{margin-top:auto;padding-top:0}
+.sp p+.part{margin-top:16px}
+.spaw{margin-top:28px;background:var(--zc);color:#fff;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);align-items:stretch}
+.spaw-tr{padding:clamp(28px,4vw,56px)}
+#na-co .spaw .nr{color:#fff;border-color:#4CC488;background:linear-gradient(#4CC488,#4CC488) left top/3px 26% no-repeat,linear-gradient(#4CC488,#4CC488) left bottom/3px 26% no-repeat}
+.spaw h3{margin:18px 0 12px;font-size:clamp(26px,2.8vw,36px)}
+.spaw-lead{color:#D6E3DC;font-size:18px}
+#na-co .spaw .ptk li{border-color:rgba(255,255,255,.18);color:#D6E3DC}
+#na-co .spaw .ptk li b{color:#fff;font-weight:600}
+#na-co .spaw .ptk li::before{border-color:#4CC488}
+.pomiary{margin-top:24px;padding:18px 20px;background:rgba(255,255,255,.07);border-left:3px solid #4CC488;font-size:16.5px;color:#D6E3DC}
+.pomiary b{display:block;color:#fff;font-family:Jost,sans-serif;font-weight:600;font-size:18px;margin-bottom:4px}
+#na-co .spaw .part{color:#B8C4BE;border-color:#4CC488}
+.spaw-zdj{position:relative;background:var(--sz);display:flex;align-items:center;justify-content:center;padding:36px 28px 36px 36px;min-height:360px}
+.spaw-zdj .s-stol{width:100%;max-width:460px;height:auto}
+.spaw-zdj .s-filtr{position:absolute;right:22px;bottom:22px;width:30%;max-width:190px;height:auto}
+.dalsze{margin-top:28px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.dl{background:var(--sz);display:flex;flex-direction:column;align-items:flex-start}
+.dl img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.dl .nr{margin:22px 24px 0}
+.dl h3{margin:14px 24px 10px;font-size:21px!important}
+.dl p{margin:0 24px 26px;color:var(--t2);font-size:16px}
+.dl-tekst{background:var(--zh);color:#fff;position:relative;justify-content:flex-end;min-height:100%}
+.dl-tekst::before{content:"";position:absolute;inset:14px;border:3px solid rgba(255,255,255,.55);border-left:0;pointer-events:none;
+background:linear-gradient(rgba(255,255,255,.55),rgba(255,255,255,.55)) left top/3px 22% no-repeat,linear-gradient(rgba(255,255,255,.55),rgba(255,255,255,.55)) left bottom/3px 22% no-repeat}
+#na-co .dl-tekst .nr{color:#fff;border-color:#fff;background:linear-gradient(#fff,#fff) left top/3px 26% no-repeat,linear-gradient(#fff,#fff) left bottom/3px 26% no-repeat;margin-top:34px}
+.dl-tekst h3{font-size:clamp(22px,2vw,26px)!important}
+.dl-tekst p{color:#E2F2E9;font-size:16.5px;margin-bottom:0}
+#na-co .dl-tekst .ptk{margin:16px 24px 34px;align-self:stretch}
+#na-co .dl-tekst .ptk li{color:#fff;border-color:rgba(255,255,255,.3);font-size:15.5px}
+#na-co .dl-tekst .ptk li::before{border-color:#fff}
+.branze{margin-top:clamp(56px,7vw,88px)}
+.br-glowa{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px 64px;align-items:end;margin-bottom:28px}
+.br-glowa h3{font-size:clamp(26px,3vw,38px)!important}
+.br-glowa p{color:var(--t2);font-size:17.5px;max-width:34em}
+.br-tabs{display:flex;gap:0;border-bottom:3px solid var(--z);overflow-x:auto;scrollbar-width:none}
+.br-tabs::-webkit-scrollbar{display:none}
+.br-tabs button{flex:1 0 auto;font:600 16.5px/1.25 Jost,sans-serif;color:var(--t);background:var(--sz);border:0;border-right:1px solid #fff;padding:16px 20px;cursor:pointer;text-align:left;min-height:56px}
+.br-tabs button:hover{color:var(--zh);background:#E2EEE6}
+.br-tabs button[aria-selected="true"]{background:var(--zh);color:#fff}
+.br-tabs button:focus-visible{outline:3px solid rgba(0,153,63,.45);outline-offset:-3px}
+.br-panel{padding:34px 0 8px}
+.br-panel h4{font:600 clamp(20px,2vw,24px)/1.2 Jost,sans-serif;margin:0 0 22px}
+.js .br-panel[hidden]{display:none}
+.urz{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px 28px}
+.urz li{position:relative;padding:18px 0 0;border-top:1px solid #D3D9D6;font-size:15.5px;color:var(--t2)}
+.urz li::before{content:"";position:absolute;left:0;top:-2px;width:48px;height:3px;background:var(--z)}
+.urz b{display:block;font:600 18px/1.25 Jost,sans-serif;color:var(--t);margin-bottom:6px}
+.br-stopka{margin-top:34px;padding:18px 22px;background:#EAF6EF;border-left:3px solid var(--z);font-size:16.5px}
+.br-stopka a{color:var(--zh);font-weight:600}
+@media (max-width:1099px){.urz{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:999px){
+ .nr1{grid-template-columns:1fr}
+ .nr1-zdj{padding:24px 26px}
+ .sprzet,.dalsze{grid-template-columns:1fr 1fr}
+ .sprzet .sp:last-child{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;column-gap:28px;align-content:start}
+ .sprzet .sp:last-child .sp-zdj{grid-row:1/6;margin-bottom:0}
+ .sprzet .sp:last-child>:not(.sp-zdj){grid-column:2}
+ .sprzet .sp:last-child .nr{margin-top:0}
+ .dalsze .dl-tekst{grid-column:1/-1}
+ .spaw{grid-template-columns:1fr}
+ .spaw-zdj{min-height:0;padding:28px}
+ .spaw-zdj .s-stol{max-width:420px}
+ .br-glowa{grid-template-columns:1fr}
+ .urz{grid-template-columns:1fr 1fr}
+}
+@media (max-width:640px){
+ .sprzet,.dalsze{grid-template-columns:1fr;gap:34px}
+ .sprzet .sp:last-child{display:flex}
+ .sprzet .sp:last-child .sp-zdj{margin-bottom:22px}
+ .nr1-zdj{gap:6px;padding:20px 18px}
+ .nr1-zdj::before{inset:8px}
+ .spaw-zdj{padding:22px 18px}
+ .spaw-zdj .s-filtr{right:12px;bottom:12px;width:28%}
+ .br-tabs{margin-inline:-16px;padding-inline:16px;border-bottom:0;flex-wrap:nowrap}
+ .br-tabs button{flex:0 0 auto;font-size:15.5px;padding:13px 16px;min-height:50px;max-width:62vw;white-space:normal}
+ .br-panel{padding-top:26px;border-top:3px solid var(--z)}
+ .urz{grid-template-columns:1fr;gap:18px}
+ .urz li{padding-top:14px}
+ .dl-tekst::before{inset:10px}
+}
 </style>
 </head>
 <body>
@@ -271,8 +366,8 @@ section[id]{scroll-margin-top:72px}
  <div class="wr">
   <a class="logo" href="./" aria-label="Energia BHP - strona główna"><svg viewBox="9 31 205 46" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Energia BHP"><g fill="#1e8b57"><g transform="translate(11.63, 66.74)"><g><path d="M 13.84 -21.46 L 13.84 -17.18 L 6.45 -17.18 L 6.45 -12.90 L 13.53 -12.90 L 13.53 -8.60 L 6.45 -8.60 L 6.45 -4.29 L 13.84 -4.29 L 13.84 0 L 1.56 0 L 1.56 -21.46 Z M 13.84 -21.46 "/></g></g></g><g fill="#1e8b57"><g transform="translate(29.33, 66.74)"><g><path d="M 6.45 -13.32 L 6.45 0 L 1.56 0 L 1.56 -21.46 L 6.45 -21.46 L 15 -8.14 L 15.04 -8.14 L 15.04 -21.46 L 19.93 -21.46 L 19.93 0 L 15.04 0 L 6.51 -13.32 Z M 6.45 -13.32 "/></g></g></g><g fill="#1e8b57"><g transform="translate(53.43, 66.74)"><g><path d="M 13.84 -21.46 L 13.84 -17.18 L 6.45 -17.18 L 6.45 -12.90 L 13.53 -12.90 L 13.53 -8.60 L 6.45 -8.60 L 6.45 -4.29 L 13.84 -4.29 L 13.84 0 L 1.56 0 L 1.56 -21.46 Z M 13.84 -21.46 "/></g></g></g><g fill="#1e8b57"><g transform="translate(71.13, 66.74)"><g><path d="M 1.56 -21.46 L 9.23 -21.46 C 11.30 -21.46 12.99 -20.91 14.29 -19.81 C 15.59 -18.71 16.25 -17.14 16.25 -15.09 C 16.25 -13.51 15.85 -12.19 15.06 -11.12 C 14.26 -10.06 13.19 -9.31 11.84 -8.87 L 19.23 0 L 13.01 0 L 6.45 -8.48 L 6.45 0 L 1.56 0 Z M 6.45 -11.95 L 7.03 -11.95 C 7.47 -11.95 7.85 -11.95 8.17 -11.96 C 8.48 -11.98 8.83 -12.05 9.23 -12.15 C 9.64 -12.25 9.96 -12.40 10.20 -12.59 C 10.44 -12.78 10.64 -13.07 10.82 -13.43 C 11.00 -13.80 11.09 -14.24 11.09 -14.76 C 11.09 -15.28 11.00 -15.72 10.82 -16.09 C 10.64 -16.45 10.44 -16.73 10.20 -16.92 C 9.96 -17.10 9.64 -17.25 9.23 -17.35 C 8.83 -17.46 8.48 -17.52 8.17 -17.54 C 7.85 -17.56 7.47 -17.57 7.03 -17.57 L 6.45 -17.57 Z M 6.45 -11.95 "/></g></g></g><g fill="#1e8b57"><g transform="translate(92.36, 66.74)"><g><path d="M 20.98 -12.03 L 20.98 -7.35 C 20.42 -4.81 19.20 -2.89 17.32 -1.57 C 15.46 -0.26 13.37 0.39 11.06 0.39 C 8.16 0.39 5.69 -0.69 3.65 -2.85 C 1.61 -5.03 0.59 -7.65 0.59 -10.71 C 0.59 -13.84 1.58 -16.47 3.57 -18.62 C 5.57 -20.78 8.07 -21.85 11.06 -21.85 C 14.55 -21.85 17.31 -20.64 19.34 -18.20 L 16.14 -14.68 C 14.99 -16.51 13.39 -17.43 11.34 -17.43 C 9.83 -17.43 8.54 -16.78 7.48 -15.46 C 6.42 -14.16 5.89 -12.58 5.89 -10.71 C 5.89 -8.89 6.42 -7.33 7.48 -6.04 C 8.54 -4.75 9.83 -4.10 11.34 -4.10 C 12.59 -4.10 13.67 -4.48 14.60 -5.23 C 15.54 -5.99 16.01 -7 16.01 -8.25 L 11.06 -8.25 L 11.06 -12.03 Z M 20.98 -12.03 "/></g></g></g><g fill="#1e8b57"><g transform="translate(116.54, 66.74)"><g><path d="M 6.45 -21.46 L 6.45 0 L 1.56 0 L 1.56 -21.46 Z M 6.45 -21.46 "/></g></g></g><g fill="#1e8b57"><g transform="translate(127.16, 66.74)"><g><path d="M 12.46 -21.46 L 21.14 0 L 15.87 0 L 14.29 -4.29 L 6.12 -4.29 L 4.53 0 L -0.73 0 L 7.93 -21.46 Z M 12.62 -8.59 L 10.23 -14.84 L 10.17 -14.84 L 7.78 -8.59 Z M 12.62 -8.59 "/></g></g></g><g fill="currentColor"><g transform="translate(157.38, 62.08)" fill="currentColor"><g fill="currentColor"><path d="M 1.48 0 L 1.48 -16.59 L 7.29 -16.59 C 9.30 -16.59 10.83 -16.20 11.87 -15.43 C 12.91 -14.66 13.43 -13.53 13.43 -12.04 C 13.43 -11.23 13.22 -10.51 12.81 -9.89 C 12.39 -9.27 11.81 -8.82 11.06 -8.53 C 11.91 -8.32 12.58 -7.89 13.07 -7.25 C 13.56 -6.60 13.81 -5.81 13.81 -4.87 C 13.81 -3.28 13.30 -2.07 12.28 -1.25 C 11.26 -0.42 9.82 -0.00 7.93 0 Z M 4.90 -7.21 L 4.90 -2.75 L 7.82 -2.75 C 8.62 -2.75 9.25 -2.93 9.70 -3.31 C 10.16 -3.69 10.39 -4.22 10.39 -4.90 C 10.39 -6.42 9.60 -7.19 8.03 -7.21 Z M 4.90 -9.64 L 7.43 -9.64 C 9.15 -9.67 10.01 -10.35 10.01 -11.70 C 10.01 -12.45 9.79 -12.99 9.35 -13.32 C 8.92 -13.66 8.23 -13.82 7.29 -13.82 L 4.90 -13.82 Z M 4.90 -9.64 " fill="currentColor"/></g></g></g><g fill="currentColor"><g transform="translate(174.61, 62.08)" fill="currentColor"><g fill="currentColor"><path d="M 14.98 0 L 11.56 0 L 11.56 -7.10 L 4.90 -7.10 L 4.90 0 L 1.48 0 L 1.48 -16.59 L 4.90 -16.59 L 4.90 -9.87 L 11.56 -9.87 L 11.56 -16.59 L 14.98 -16.59 Z M 14.98 0 " fill="currentColor"/></g></g></g><g fill="currentColor"><g transform="translate(193.44, 62.08)" fill="currentColor"><g fill="currentColor"><path d="M 4.90 -5.84 L 4.90 0 L 1.48 0 L 1.48 -16.59 L 7.95 -16.59 C 9.20 -16.59 10.29 -16.36 11.23 -15.90 C 12.17 -15.45 12.91 -14.81 13.42 -13.96 C 13.92 -13.12 14.18 -12.17 14.18 -11.10 C 14.18 -9.47 13.62 -8.18 12.51 -7.25 C 11.39 -6.31 9.86 -5.84 7.90 -5.84 Z M 4.90 -8.60 L 7.95 -8.60 C 8.85 -8.60 9.54 -8.82 10.01 -9.25 C 10.49 -9.67 10.73 -10.28 10.73 -11.07 C 10.73 -11.89 10.49 -12.54 10.01 -13.04 C 9.53 -13.54 8.87 -13.80 8.03 -13.82 L 4.90 -13.82 Z M 4.90 -8.60 " fill="currentColor"/></g></g></g><path stroke-linecap="butt" transform="matrix(0.74, 0, 0, 0.74, 152.91, 34.02)" fill="none" stroke-linejoin="miter" d="M 0.00 1.49 L 80.79 1.49 " stroke="#1e8b57" stroke-width="3"/><path stroke-linecap="butt" transform="matrix(0.74, 0, 0, 0.74, 152.91, 73.06)" fill="none" stroke-linejoin="miter" d="M 0.00 1.49 L 80.79 1.49 " stroke="#1e8b57" stroke-width="3"/><path stroke-linecap="butt" transform="matrix(0, -0.74, 0.74, 0, 210.99, 74.18)" fill="none" stroke-linejoin="miter" d="M 0.00 1.49 L 52.30 1.49 " stroke="#1e8b57" stroke-width="3"/><path stroke-linecap="butt" transform="matrix(0, -0.74, 0.74, 0, 152.91, 75.30)" fill="none" stroke-linejoin="miter" d="M -0.00 1.50 L 12.18 1.50 " stroke="#1e8b57" stroke-width="3"/><path stroke-linecap="butt" transform="matrix(0, -0.74, 0.74, 0, 152.91, 44.16)" fill="none" stroke-linejoin="miter" d="M 0.00 1.50 L 12.18 1.50 " stroke="#1e8b57" stroke-width="3"/></svg></a>
   <nav class="menu" id="menu" aria-label="Menu główne">
-   <a href="#nabor">Nabór 2027</a>
    <a href="#na-co">Na co dotacja</a>
+   <a href="#nabor">Nabór 2027</a>
    <a href="#warunki">Warunki</a>
    <a href="#jak">Jak uzyskać</a>
    <a href="#odplatnosc">Odpłatność</a>
@@ -317,6 +412,181 @@ section[id]{scroll-margin-top:72px}
  </div>
 </section>
 
+<section class="sek" id="na-co">
+ <div class="wr">
+  <div class="glowa">
+   <h2>Na co można przeznaczyć dotację z ZUS na BHP</h2>
+   <p>Najwięcej wniosków piszemy na sprzęt do pracy na wysokości, transport materiałów i stanowiska w produkcji. Poniżej urządzenia, przy których mamy największe doświadczenie. Przy każdym projekcie sprawdzamy, czy zakup mieści się w katalogu działań ZUS i jakich dokumentów wymaga.</p>
+  </div>
+
+  <article class="nr1" id="rusztowania-faraone">
+   <div class="nr1-zdj">
+    <img class="n-gl" src="img/faraone-top-system-safety-520.webp" srcset="img/faraone-top-system-safety-520.webp 520w, img/faraone-top-system-safety-800.webp 800w, img/faraone-top-system-safety-1000.webp 1000w" sizes="(min-width:1000px) 400px, 62vw" width="520" height="520" loading="lazy" alt="Rusztowanie przejezdne Faraone Top System Safety z pracownikiem na podeście">
+    <img class="n-m1" src="img/faraone-schody-400.webp" srcset="img/faraone-schody-400.webp 400w, img/faraone-schody-700.webp 700w" sizes="(min-width:1000px) 220px, 34vw" width="400" height="400" loading="lazy" alt="Wieża jezdna Faraone Top System Safety ze schodami">
+    <img class="n-m2" src="img/faraone-top-flex-400.webp" srcset="img/faraone-top-flex-400.webp 400w, img/faraone-top-flex-700.webp 700w" sizes="(min-width:1000px) 220px, 34vw" width="400" height="400" loading="lazy" alt="Rusztowanie przejezdne Faraone Top Flex XS">
+   </div>
+   <div class="nr1-tr">
+    <span class="nr">01</span>
+    <h3>Rusztowania przejezdne Faraone</h3>
+    <p class="nr1-lead">Jesteśmy dystrybutorem Faraone, więc wniosek i sprzęt przygotowujemy z jednej ręki. Dotacją można objąć kompletne zestawy rusztowań ruchomych przejezdnych zgodne z katalogiem producenta, drabiny jezdne z podestem roboczym i podesty ruchome.</p>
+    <ul class="ptk">
+     <li>wieże jezdne, także wersje ze schodami i z bezpiecznym systemem montażu</li>
+     <li>drabiny jezdne z podestem i zabezpieczeniem przed upadkiem</li>
+     <li>deklaracja zgodności z normą PN-EN 1004-1 do wniosku</li>
+    </ul>
+    <p class="uw">Dotacją nie są objęte rusztowania fasadowe i modułowe oraz drabiny przegubowe, dlatego dobór sprzętu warto zrobić przed złożeniem wniosku.</p>
+    <a class="dalej" href="https://faraone.pl/kategoria-produktu/rusztowania/" target="_blank" rel="noopener">Wieże jezdne Faraone</a>
+   </div>
+  </article>
+
+  <div class="sprzet">
+   <article class="sp">
+    <div class="sp-zdj"><img src="img/sinoboom-przegubowy-640.webp" srcset="img/sinoboom-przegubowy-640.webp 640w, img/sinoboom-przegubowy-960.webp 960w, img/sinoboom-przegubowy-1280.webp 1280w" sizes="(min-width:1000px) 380px, (min-width:700px) 46vw, 100vw" width="640" height="467" loading="lazy" alt="Podnośnik koszowy przegubowy Sinoboom na placu"></div>
+    <span class="nr">02</span>
+    <h3>Podnośniki koszowe, czyli zwyżki</h3>
+    <p>Podnośniki przegubowe, teleskopowe i nożycowe zamiast drabin i prowizorycznych podestów. Pracownik pracuje z kosza z barierkami, a nie z rusztowania stawianego za każdym razem od nowa.</p>
+    <p class="part">Współpracujemy z Multi AWP z Białegostoku, dystrybutorem podnośników Sinoboom.</p>
+   </article>
+   <article class="sp">
+    <div class="sp-zdj"><img src="img/geda-winda-dekarska-640.webp" srcset="img/geda-winda-dekarska-640.webp 640w, img/geda-winda-dekarska-960.webp 960w" sizes="(min-width:1000px) 380px, (min-width:700px) 46vw, 100vw" width="640" height="480" loading="lazy" alt="Winda dekarska GEDA przy budowie domu z dachówką"></div>
+    <span class="nr">03</span>
+    <h3>Windy dekarskie i wciągarki GEDA</h3>
+    <p>Wyciągi towarowe, wciągarki linowe i wciągniki przejmują wnoszenie dachówki, płyt i materiałów na dach i rusztowanie. Mniej dźwigania po drabinie to mniej urazów kręgosłupa i upadków.</p>
+    <p class="part">Współpracujemy z GEDA (geda24.pl), generalnym dystrybutorem wind i wciągarek GEDA w Polsce.</p>
+   </article>
+   <article class="sp">
+    <div class="sp-zdj"><img src="img/jungheinrich-wozki-640.webp" srcset="img/jungheinrich-wozki-640.webp 640w, img/jungheinrich-wozki-960.webp 960w, img/jungheinrich-wozki-1200.webp 1200w" sizes="(min-width:1000px) 380px, (min-width:700px) 46vw, 100vw" width="640" height="400" loading="lazy" alt="Elektryczne wózki paletowe i podnośnikowe Jungheinrich w magazynie"></div>
+    <span class="nr">04</span>
+    <h3>Elektryczne wózki paletowe i podnośnikowe</h3>
+    <p>Wózki z napędem elektrycznym, prowadzone i podestowe, do przewożenia i podnoszenia palet (udźwig do 2 t, podnoszenie do 3,5 m). Zastępują ręczne przepychanie ładunków.</p>
+    <p class="part">Współpracujemy m.in. z Jungheinrich. Wózki widłowe z siedziskiem nie są objęte dotacją.</p>
+   </article>
+  </div>
+
+  <article class="spaw" id="spawalnictwo">
+   <div class="spaw-tr">
+    <span class="nr">05</span>
+    <h3>Spawalnictwo, obróbka metali, produkcja</h3>
+    <p class="spaw-lead">To branża, w której piszemy jedne z najlepszych wniosków. Klienci najczęściej kupują:</p>
+    <ul class="ptk">
+     <li><b>stoły spawalnicze z regulowaną wysokością blatu</b> (pkt 21 Katalogu działań inwestycyjnych ZUS)</li>
+     <li><b>odciągi dymów spawalniczych</b> przy stanowiskach</li>
+     <li><b>przyłbice dla spawaczy</b></li>
+     <li><b>filtrowentylację całych hal produkcyjnych</b></li>
+     <li><b>odciągi mgły olejowej</b> przy obrabiarkach</li>
+    </ul>
+    <div class="pomiary"><b>Tematy, które inni omijają.</b> Filtrowentylacja i odciągi mgły olejowej wymagają pomiarów środowiska pracy, dlatego większość firm doradczych ich nie podejmuje. My współpracujemy z akredytowanymi laboratoriami w całym kraju i prowadzimy projekt od pomiarów do rozliczenia.</div>
+    <p class="part">Współpracujemy z producentami stołów spawalniczych, m.in. G.P.P.H. i Pos-met.</p>
+   </div>
+   <div class="spaw-zdj">
+    <img class="s-stol" src="img/gpph-stol-podnoszony-600.webp" srcset="img/gpph-stol-podnoszony-600.webp 600w, img/gpph-stol-podnoszony-900.webp 900w, img/gpph-stol-podnoszony-1200.webp 1200w" sizes="(min-width:1000px) 460px, 80vw" width="600" height="600" loading="lazy" alt="Stół spawalniczy GPPH z hydraulicznym podnoszeniem blatu">
+    <img class="s-filtr" src="img/gpph-filtrowentylacja-400.webp" srcset="img/gpph-filtrowentylacja-400.webp 400w, img/gpph-filtrowentylacja-700.webp 700w" sizes="(min-width:1000px) 190px, 30vw" width="400" height="545" loading="lazy" alt="Urządzenie filtrowentylacyjne GPPH do hal spawalniczych">
+   </div>
+  </article>
+
+  <div class="dalsze">
+   <article class="dl dl-tekst" id="odpylanie">
+    <span class="nr">06</span>
+    <h3>Odpylanie przemysłowe w meblarstwie i obróbce drewna</h3>
+    <p>Instalacje odpylające i odciągi wiórów przy maszynach, cyklony, filtry i wentylacja miejscowa. To trudny temat, bo zaczyna się od pomiarów stężeń pyłu drewna, i właśnie za takie się zabieramy. W branży meblarskiej i drzewnej mamy wielu klientów.</p>
+    <ul class="ptk">
+     <li>odciągi wiórów i pyłu przy maszynach</li>
+     <li>odpylacze, cyklony i filtry</li>
+     <li>pomiary pyłu z akredytowanym laboratorium</li>
+    </ul>
+   </article>
+   <article class="dl">
+    <img src="img/oswietlenie-420.webp" srcset="img/oswietlenie-420.webp 420w, img/oswietlenie-640.webp 640w" sizes="(min-width:1000px) 380px, (min-width:700px) 46vw, 100vw" width="420" height="280" loading="lazy" alt="Oświetlenie przemysłowe w hali magazynowej">
+    <span class="nr">07</span>
+    <h3>Oświetlenie stanowisk pracy</h3>
+    <p>Systemy oświetlenia zgodne z normami dla pomieszczeń i stanowisk. Inni często pomijają ten temat, bo wymaga pomiarów środowiska pracy. My je organizujemy.</p>
+   </article>
+   <article class="dl">
+    <img src="img/wentylacja-420.webp" srcset="img/wentylacja-420.webp 420w, img/wentylacja-640.webp 640w" sizes="(min-width:1000px) 380px, (min-width:700px) 46vw, 100vw" width="420" height="280" loading="lazy" alt="Jednostka klimatyzacji zamontowana na ścianie">
+    <span class="nr">08</span>
+    <h3>Wentylacja i klimatyzacja</h3>
+    <p>Wentylacja ogólna i miejscowa, klimatyzacja do pracy w mikroklimacie gorącym lub zimnym, filtry i wentylatory.</p>
+   </article>
+  </div>
+
+  <div class="branze" id="branze">
+   <div class="br-glowa">
+    <h3>Dotacja z ZUS w Twojej branży</h3>
+    <p>Wybierz branżę i zobacz przykłady urządzeń, które wpisują się w katalog działań ZUS. Dofinansowanie dotyczy wyłącznie urządzeń fabrycznie nowych.</p>
+   </div>
+   <div class="br-tabs" role="tablist" aria-label="Branże">
+    <button type="button" role="tab" id="t-budowlana" aria-controls="branza-budowlana" aria-selected="true">Budowlana i dekarstwo</button>
+    <button type="button" role="tab" id="t-instalacje" aria-controls="branza-instalacje" aria-selected="false" tabindex="-1">Instalacje i praca na wysokości</button>
+    <button type="button" role="tab" id="t-spawalnie" aria-controls="branza-spawalnie" aria-selected="false" tabindex="-1">Spawalnie i obróbka metali</button>
+    <button type="button" role="tab" id="t-stolarnie" aria-controls="branza-stolarnie" aria-selected="false" tabindex="-1">Stolarnie i meblarstwo</button>
+    <button type="button" role="tab" id="t-lesne" aria-controls="branza-lesne" aria-selected="false" tabindex="-1">Prace leśne, ziemne i drogowe</button>
+   </div>
+
+   <div class="br-panel" role="tabpanel" id="branza-budowlana" aria-labelledby="t-budowlana">
+    <h4>Budowlana, wykończenia, dekarstwo</h4>
+    <ul class="urz">
+     <li><b>Rusztowania przejezdne</b>wieże jezdne w kompletnych zestawach, drabiny jezdne z podestem roboczym</li>
+     <li><b>Podnośniki koszowe i podesty ruchome</b>przegubowe, teleskopowe, nożycowe, masztowe i wiszące</li>
+     <li><b>Windy dekarskie i wciągarki</b>wyciągi towarowe, wciągarki i wciągniki, żurawiki</li>
+     <li><b>Zabezpieczenie wykopów</b>szalunki typu boks i słupowe do prac w wykopach</li>
+     <li><b>Wygrodzenie stref pracy</b>tymczasowe balustrady i bariery z oznakowaniem ostrzegawczym</li>
+     <li><b>Transport materiałów</b>elektryczne wózki paletowe, schodołazy, wózki platformowe</li>
+     <li><b>Sprzęt chroniący przed upadkiem</b>szelki, urządzenia kotwiczące, sprzęt ewakuacyjny</li>
+     <li><b>Sygnalizacja zagrożeń</b>detektory gazów, wiatromierze, sygnalizatory stref niebezpiecznych</li>
+    </ul>
+   </div>
+   <div class="br-panel" role="tabpanel" id="branza-instalacje" aria-labelledby="t-instalacje">
+    <h4>Instalacje, praca na wysokości</h4>
+    <ul class="urz">
+     <li><b>Ochrona przed porażeniem prądem</b>osłony izolacyjne, uziemiacze, drążki izolacyjne, wskaźniki napięcia, podesty i chodniki elektroizolacyjne</li>
+     <li><b>Podnośniki koszowe i podesty ruchome</b>także wózki kompletacyjne podnoszące pracownika z ładunkiem</li>
+     <li><b>Rusztowania przejezdne</b>wieże jezdne, drabiny jezdne z podestem, siatki i zabezpieczenia krawędzi</li>
+     <li><b>Dostęp linowy i asekuracja</b>sprzęt do pracy w dostępie linowym, urządzenia kotwiczące, sprzęt ewakuacyjny</li>
+     <li><b>Wciągarki i wyciągi</b>wciągarki z jednym uchwytem, wyciągi towarowe, schodołazy</li>
+     <li><b>Sygnalizacja zagrożeń</b>ręczne detektory gazów, belki i sygnalizatory świetlne</li>
+    </ul>
+   </div>
+   <div class="br-panel" role="tabpanel" id="branza-spawalnie" aria-labelledby="t-spawalnie">
+    <h4>Spawalnie, obróbka metali, produkcja maszyn</h4>
+    <ul class="urz">
+     <li><b>Stoły spawalnicze</b>z automatyczną regulacją wysokości blatu</li>
+     <li><b>Wentylacja i odciągi</b>odciągi dymów spawalniczych, filtrowentylacja hal, odciągi mgły olejowej, okapy i ssawki</li>
+     <li><b>Ochrona przed promieniowaniem</b>ekrany, osłony i kurtyny spawalnicze</li>
+     <li><b>Ochrona przed hałasem</b>kabiny, obudowy i ekrany dźwiękochłonne, tłumiki akustyczne</li>
+     <li><b>Oświetlenie</b>systemy oświetlenia hal i stanowisk zgodne z normami</li>
+     <li><b>Przenoszenie ciężkich elementów</b>żurawiki, suwnice, manipulatory i chwytaki</li>
+     <li><b>Transport wewnętrzny</b>elektryczne wózki paletowe i podnośnikowe</li>
+     <li><b>Praca na wysokości</b>podesty ruchome przy maszynach i regałach</li>
+    </ul>
+   </div>
+   <div class="br-panel" role="tabpanel" id="branza-stolarnie" aria-labelledby="t-stolarnie">
+    <h4>Stolarnie, meblarstwo, obróbka drewna</h4>
+    <ul class="urz">
+     <li><b>Odpylanie</b>odciągi wiórów i pyłu przy maszynach, odpylacze, cyklony, filtry</li>
+     <li><b>Bezpieczeństwo maszyn</b>osłony, kurtyny świetlne, skanery, urządzenia blokujące i wyłączniki odcinające zasilanie</li>
+     <li><b>Ochrona przed hałasem</b>kabiny, obudowy i ekrany dźwiękochłonne, tłumiki akustyczne</li>
+     <li><b>Oświetlenie</b>systemy oświetlenia hal i stanowisk zgodne z normami</li>
+     <li><b>Przenoszenie płyt i elementów</b>manipulatory podciśnieniowe, żurawiki, wózki platformowe nożycowe</li>
+     <li><b>Stanowiska pracy</b>stoły z automatyczną regulacją wysokości, np. tapicerskie</li>
+     <li><b>Transport wewnętrzny</b>elektryczne wózki paletowe i podnośnikowe</li>
+    </ul>
+   </div>
+   <div class="br-panel" role="tabpanel" id="branza-lesne" aria-labelledby="t-lesne">
+    <h4>Prace leśne, ziemne i drogowe</h4>
+    <ul class="urz">
+     <li><b>Zrywka drewna</b>zestawy do zrywki: przyczepa leśna z żurawiem</li>
+     <li><b>Zabezpieczenie wykopów</b>szalunki typu boks i słupowe do doraźnych prac w wykopach</li>
+     <li><b>Wygrodzenie stref pracy</b>tymczasowe balustrady i bariery z oznakowaniem ostrzegawczym</li>
+     <li><b>Sygnalizacja zagrożeń</b>belki świetlne, sygnalizatory stref, detektory gazów, wiatromierze</li>
+     <li><b>Praca na wysokości</b>podesty ruchome, sprzęt chroniący przed upadkiem, urządzenia kotwiczące</li>
+     <li><b>Transport materiałów</b>wózki platformowe, wciągarki, elektryczne wózki paletowe</li>
+    </ul>
+   </div>
+   <p class="br-stopka">Katalog działań ZUS nie jest zamknięty. Jeśli planowanego urządzenia nie ma na liście, sprawdzimy, czy wpisuje się w zakres dofinansowania. <a href="#kontakt">Zapytaj o swoje urządzenie</a> albo zadzwoń: <a href="tel:+48697333390">697 333 390</a>.</p>
+  </div>
+ </div>
+</section>
+
 <section class="sek" id="nabor">
  <div class="wr nabor">
   <h2>Termin naboru - Konkurs ZUS 2027 (nr 2027.01)</h2>
@@ -344,25 +614,6 @@ section[id]{scroll-margin-top:72px}
    <li>nie ubiega się o kolejne dofinansowanie przed upływem 3 lat od dnia wypłaty przez ZUS całości ostatniego dofinansowania;</li>
    <li>nie ubiega się o kolejne dofinansowanie przed upływem 3 lat od dnia zwrotu dofinansowania, do którego został zobowiązany.</li>
   </ol>
- </div>
-</section>
-
-<section class="sek" id="na-co">
- <div class="wr">
-  <div class="glowa">
-   <h2>Na co można przeznaczyć dotację z ZUS na BHP</h2>
-   <p>Konkurs ZUS „Dofinansowanie działań płatnika składek na poprawę bezpieczeństwa i higieny pracy”. Projekty mają poprawiać bezpieczeństwo i higienę pracy, zmniejszać zagrożenie wypadkami i chorobami zawodowymi oraz ograniczać szkodliwe czynniki na stanowiskach pracy, np. przez zakup maszyn, urządzeń i środków ochrony indywidualnej.</p>
-  </div>
-  <div class="karty">
-   <article class="karta"><img src="img/wentylacja-420.webp" srcset="img/wentylacja-420.webp 420w, img/wentylacja-640.webp 640w" sizes="(min-width:1000px) 380px, 230px" width="420" height="280" loading="lazy" alt="Jednostka klimatyzacji zamontowana na ścianie"><h3>Wentylacja i klimatyzacja</h3><p>Centrale wentylacyjne i klimatyzacyjne, wentylatory, filtry, odpylanie i filtrowentylacja.</p></article>
-   <article class="karta"><img src="img/oswietlenie-420.webp" srcset="img/oswietlenie-420.webp 420w, img/oswietlenie-640.webp 640w" sizes="(min-width:1000px) 380px, 230px" width="420" height="280" loading="lazy" alt="Oświetlenie przemysłowe w hali magazynowej"><h3>Oświetlenie</h3><p>Systemy oświetlenia dopasowane do pracy, np. w magazynach, w tym wymiana na energooszczędne LED.</p></article>
-   <article class="karta"><img src="img/wozek-magazyn-420.webp" srcset="img/wozek-magazyn-420.webp 420w, img/wozek-magazyn-640.webp 640w" sizes="(min-width:1000px) 380px, 230px" width="420" height="280" loading="lazy" alt="Wózek widłowy między regałami magazynu"><h3>Urządzenia magazynowe</h3><p>Wózki, suwnice, chwytaki i dźwigi, które odciążają układ mięśniowo-szkieletowy pracowników.</p></article>
-   <article class="karta"><img src="img/pracownicy-kaski-420.webp" srcset="img/pracownicy-kaski-420.webp 420w, img/pracownicy-kaski-640.webp 640w" sizes="(min-width:1000px) 380px, 230px" width="420" height="280" loading="lazy" alt="Pracownicy w kaskach ochronnych przy wejściu do hali"><h3>Wyposażenie ochronne</h3><p>Osłony i ekrany chroniące przed hałasem i promieniowaniem optycznym.</p></article>
-   <article class="karta"><img src="img/fotele-gabinet-420.webp" srcset="img/fotele-gabinet-420.webp 420w, img/fotele-gabinet-640.webp 640w" sizes="(min-width:1000px) 380px, 230px" width="420" height="280" loading="lazy" alt="Fotel z regulacją wysokości w gabinecie"><h3>Stoły i fotele specjalistyczne</h3><p>Z regulacją wysokości, do gabinetów medycznych, fizjoterapeutycznych, kosmetycznych i fryzjerskich.</p></article>
-   <article class="karta"><img src="img/sterylizacja-420.webp" srcset="img/sterylizacja-420.webp 420w, img/sterylizacja-640.webp 640w" sizes="(min-width:1000px) 380px, 230px" width="420" height="280" loading="lazy" alt="Personel w odzieży ochronnej przy urządzeniu do dezynfekcji"><h3>Sterylizacja i dezynfekcja</h3><p>Autoklawy i urządzenia, które chronią przy narażeniu na szkodliwe czynniki biologiczne.</p></article>
-  </div>
-  <p class="przes">Przesuń, aby zobaczyć więcej.</p>
-  <a class="dalej" href="w-przygotowaniu.html">Pełny katalog działań z limitami kwot</a>
  </div>
 </section>
 
@@ -514,7 +765,7 @@ section[id]{scroll-margin-top:72px}
    </div>
    <div>
     <h3>Na stronie</h3>
-    <ul><li><a href="#nabor">Nabór 2027</a></li><li><a href="#na-co">Na co dotacja</a></li><li><a href="#warunki">Warunki</a></li><li><a href="#jak">Jak uzyskać</a></li><li><a href="#odplatnosc">Odpłatność</a></li><li><a href="pytania-i-odpowiedzi.html">Pytania i odpowiedzi</a></li><li><a href="najczestsze-bledy-we-wnioskach.html">Najczęstsze błędy we wnioskach</a></li><li><a href="zus-a-strategia-vision-zero.html">ZUS a strategia Vision Zero</a></li></ul>
+    <ul><li><a href="#na-co">Na co dotacja</a></li><li><a href="#nabor">Nabór 2027</a></li><li><a href="#warunki">Warunki</a></li><li><a href="#jak">Jak uzyskać</a></li><li><a href="#odplatnosc">Odpłatność</a></li><li><a href="pytania-i-odpowiedzi.html">Pytania i odpowiedzi</a></li><li><a href="najczestsze-bledy-we-wnioskach.html">Najczęstsze błędy we wnioskach</a></li><li><a href="zus-a-strategia-vision-zero.html">ZUS a strategia Vision Zero</a></li></ul>
    </div>
   </div>
   <div class="dol">
@@ -537,7 +788,16 @@ window.addEventListener('mouseup',function(){if(d){d=false;t.style.scrollSnapTyp
 t.addEventListener('mousemove',function(e){if(d){e.preventDefault();ruch=Math.abs(e.pageX-x);t.scrollLeft=s-(e.pageX-x)}});
 t.addEventListener('click',function(e){if(ruch>6){e.preventDefault();e.stopPropagation();ruch=0}},true);
 t.addEventListener('dragstart',function(e){e.preventDefault()})}
-przeciagaj(document.querySelector('.karty'));
+var k=document.querySelector('.karty');if(k)przeciagaj(k);
+// zakładki branż
+var tl=document.querySelector('.br-tabs');
+if(tl){document.documentElement.classList.add('js');
+var tb=[].slice.call(tl.querySelectorAll('[role=tab]'));
+function pokaz(t,fokus){tb.forEach(function(x){var on=x===t;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;document.getElementById(x.getAttribute('aria-controls')).hidden=!on});if(fokus)t.focus();if(tl.scrollWidth>tl.clientWidth)tl.scrollLeft=t.offsetLeft-tl.offsetLeft-16}
+tb.forEach(function(t,i){t.addEventListener('click',function(){pokaz(t);history.replaceState(null,'','#'+t.getAttribute('aria-controls'))});
+t.addEventListener('keydown',function(e){var n=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(n){e.preventDefault();pokaz(tb[(i+n+tb.length)%tb.length],true)}})});
+function zHasha(){var h=location.hash.slice(1);var t=tb.filter(function(x){return x.getAttribute('aria-controls')===h})[0];pokaz(t||tb[0]);if(t)document.getElementById('branze').scrollIntoView()}
+zHasha();window.addEventListener('hashchange',zHasha)}
 })();
 </script>
 </body>
